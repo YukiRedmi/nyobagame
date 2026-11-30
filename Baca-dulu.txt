@@ -1,0 +1,23 @@
+THE SAINT OF BRITANIA
+Sepotong Kue untuk Dua Orang
+
+Untuk bermain, ekstrak seluruh ZIP ke satu folder, lalu buka index.html di Chrome, Edge, Firefox, atau Safari versi terbaru. Gambar, musik, dan cerita dapat dimainkan secara luring.
+
+Pada awal cerita, pergantian waktu dan perpindahan adegan, narasi Evelyn muncul di tengah layar. Setelah seluruh teks tampil, tekan Lanjutkan, Spasi, Enter, atau panah kanan. Otomatis dan Lewati berhenti di setiap pengantar. Kecepatan teks dan ukuran huruf dapat diubah di Pengaturan.
+
+Ketuk atau klik dialog untuk menampilkan seluruh kalimat. Ketuk lagi untuk lanjut. Spasi dan panah kanan juga melanjutkan, panah kiri mengulang, angka 1–3 memilih jawaban. Tekan H untuk melihat ilustrasi dalam layar penuh permainan. Musik mulai setelah interaksi pertama dan volumenya bisa diubah di Pengaturan.
+
+Menu Simpan & muat berisi tiga slot. Game menyimpan kemajuan secara otomatis pada peramban yang digunakan. Gunakan Unduh berkas progres jika ingin pindah perangkat atau berpindah antara HTML satu berkas dan versi folder. Di perangkat tujuan, buka Pengaturan, Simpan & muat, kemudian Impor berkas progres.
+
+Jurnal mencatat percakapan, waktu acuan pemeran, dan setiap keputusan. Pilih Ulangi untuk menempuh jawaban lain dari sana. Galeri Adegan terbuka seiring permainan. Galeri Tokoh, Latar, dan Musik dapat dibuka dari menu utama.
+
+Isi paket
+index.html — permainan lengkap beserta kode antarmuka, cerita, pilihan, kondisi rute, dan petunjuk aset.
+aset/latar — 108 latar terpisah untuk digunakan dalam permainan.
+aset/aktor — atlas potret, masing-masing berisi 15 ekspresi.
+aset/ekspresi — lembar ekspresi berlabel dari gambar yang kamu kirim.
+aset/adegan — ilustrasi peristiwa dan variasi kiriman untuk galeri.
+aset/musik — 11 lagu instrumental orisinal dalam format MP3.
+Referensi — lembar asli Simon Satania dan Yuki Muramasa dalam format PNG.
+Panduan-waktu-pemeran-dan-rute.txt — jadwal kemunculan dan petunjuk empat epilog. Bagian akhir panduan memuat bocoran.
+Latar-4-Panel — 27 lembar WebP ukuran 1920 × 1080 dengan nama di kiri atas setiap panel.
